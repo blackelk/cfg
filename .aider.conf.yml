@@ -1,8 +1,6 @@
 model: anthropic/claude-opus-5-5
 editor-model: anthropic/claude-sonnet-5-5
 
-model-settings-file: ~/.aider/model_settings.yml
-
 thinking-tokens: 0
 map-tokens: 2048
 
