@@ -24,6 +24,10 @@ dirty-commits: false
 assistant-output-color: "#0088ff"
 pretty: true
 
+analytics-disable: true
+check-update: false
+detect-urls: false
+
 read:
     - ~/.aider/instructions/behaviour.md
     - ~/.aider/instructions/markdown.md
